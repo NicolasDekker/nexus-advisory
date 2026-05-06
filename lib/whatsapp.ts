@@ -1,0 +1,2 @@
+export const WHATSAPP_CTA_URL =
+  "https://wa.me/5491157104003?text=Hola%20Nexus%20Advisory%20Group%2C%20vengo%20de%20su%20sitio%20web%20nexusvitaladvisory.com.%20Soy%20%5BNombre%2FCargo%5D%20y%20me%20interesa%20recibir%20asesoramiento%20sobre%20sus%20soluciones%20integrales%20en%20el%20%C3%A1rea%20de%20%5BSalud%20%2F%20Bienes%20Ra%C3%ADces%20%2F%20Alimentaci%C3%B3n%5D.%20%C2%BFPodr%C3%ADamos%20coordinar%20una%20breve%20llamada%3F"
