@@ -4,80 +4,89 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(0.985 0.01 255);
-  --foreground: oklch(0.2 0.02 250);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2 0.02 250);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2 0.02 250);
-  --primary: oklch(0.24 0.07 255);
-  --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.96 0.015 255);
-  --secondary-foreground: oklch(0.2 0.02 250);
-  --muted: oklch(0.95 0.015 255);
-  --muted-foreground: oklch(0.44 0.03 252);
-  --accent: oklch(0.76 0.13 84);
-  --accent-foreground: oklch(0.2 0.02 250);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.89 0.02 253);
-  --input: oklch(0.95 0.015 255);
-  --ring: oklch(0.76 0.13 84);
-  --chart-1: oklch(0.24 0.07 255);
-  --chart-2: oklch(0.76 0.13 84);
-  --chart-3: oklch(0.35 0.06 252);
-  --chart-4: oklch(0.67 0.11 82);
-  --chart-5: oklch(0.47 0.05 250);
+  /* Brand tokens — Nexus Advisory Group business card */
+  --navy-dark: #18253B;
+  --navy-card: #1E2F4A;
+  --gold-brand: #D6A640;
+
+  --background: #18253B;
+  --foreground: #FFFFFF;
+  --card: #1E2F4A;
+  --card-foreground: #FFFFFF;
+  --popover: #1E2F4A;
+  --popover-foreground: #FFFFFF;
+  --primary: #18253B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1E2F4A;
+  --secondary-foreground: #FFFFFF;
+  --muted: #1E2F4A;
+  --muted-foreground: #94A3B8;
+  --accent: #D6A640;
+  --accent-foreground: #18253B;
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  --border: color-mix(in srgb, #D6A640 20%, transparent);
+  --input: #1E2F4A;
+  --ring: #D6A640;
+  --chart-1: #18253B;
+  --chart-2: #D6A640;
+  --chart-3: #1E2F4A;
+  --chart-4: #DAA520;
+  --chart-5: #94A3B8;
   --radius: 0.5rem;
-  --sidebar: oklch(0.99 0 0);
-  --sidebar-foreground: oklch(0.2 0.02 250);
-  --sidebar-primary: oklch(0.24 0.07 255);
-  --sidebar-primary-foreground: oklch(0.99 0 0);
-  --sidebar-accent: oklch(0.95 0.015 255);
-  --sidebar-accent-foreground: oklch(0.2 0.02 250);
-  --sidebar-border: oklch(0.89 0.02 253);
-  --sidebar-ring: oklch(0.76 0.13 84);
+  --sidebar: #18253B;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #D6A640;
+  --sidebar-primary-foreground: #18253B;
+  --sidebar-accent: #1E2F4A;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: color-mix(in srgb, #D6A640 20%, transparent);
+  --sidebar-ring: #D6A640;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --background: #18253B;
+  --foreground: #FFFFFF;
+  --card: #1E2F4A;
+  --card-foreground: #FFFFFF;
+  --popover: #1E2F4A;
+  --popover-foreground: #FFFFFF;
+  --primary: #18253B;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1E2F4A;
+  --secondary-foreground: #FFFFFF;
+  --muted: #1E2F4A;
+  --muted-foreground: #94A3B8;
+  --accent: #D6A640;
+  --accent-foreground: #18253B;
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  --border: color-mix(in srgb, #D6A640 20%, transparent);
+  --input: #1E2F4A;
+  --ring: #D6A640;
+  --chart-1: #18253B;
+  --chart-2: #D6A640;
+  --chart-3: #1E2F4A;
+  --chart-4: #DAA520;
+  --chart-5: #94A3B8;
+  --sidebar: #18253B;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #D6A640;
+  --sidebar-primary-foreground: #18253B;
+  --sidebar-accent: #1E2F4A;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: color-mix(in srgb, #D6A640 20%, transparent);
+  --sidebar-ring: #D6A640;
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), 'Montserrat', system-ui, sans-serif;
+  --font-serif: var(--font-cinzel), 'Playfair Display', Georgia, serif;
+  --font-logo: var(--font-libre-baskerville), 'Libre Baskerville', Georgia, serif;
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-navy-dark: var(--navy-dark);
+  --color-navy-card: var(--navy-card);
+  --color-gold-brand: var(--gold-brand);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -120,7 +129,24 @@
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    @apply overflow-x-hidden;
+  }
   body {
-    @apply bg-background text-foreground;
+    @apply w-full max-w-full overflow-x-hidden bg-background text-foreground font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif tracking-wide;
+  }
+  img,
+  svg,
+  video,
+  canvas {
+    @apply max-w-full;
   }
 }

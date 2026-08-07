@@ -1,87 +1,87 @@
-import { HeartPulse, Building2, UtensilsCrossed, ArrowRight } from "lucide-react"
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import {
+  HeartPulse,
+  Building2,
+  UtensilsCrossed,
+  Landmark,
+  Cpu,
+} from "lucide-react"
 
-const services = [
+const sectors = [
   {
     icon: HeartPulse,
-    title: "Salud y Servicios Prehospitalarios",
-    description: "Vertical prioritaria para organizaciones que requieren cobertura medica operativa, convenios y respuesta inmediata para equipos de trabajo y eventos.",
-    highlights: [
-      "Intermediacion operativa con prestadores",
-      "Cobertura para urgencias, traslados y telemedicina",
-      "Modelos capitados y prestacionales para empresas"
-    ]
+    title: "Salud",
+    description:
+      "Cobertura médica operativa, convenios empresariales y respuesta inmediata para equipos, eventos y organizaciones.",
   },
   {
     icon: Building2,
-    title: "Bienes Raices",
-    description: "Consultoria para locales comerciales e inversionistas que buscan activos con flujo sostenible, mejor ocupacion y decisiones de expansion con menor riesgo.",
-    highlights: [
-      "Evaluacion de ubicaciones y rentabilidad",
-      "Estrategia comercial para ocupacion de locales",
-      "Acompañamiento para inversionistas corporativos"
-    ]
+    title: "Real Estate",
+    description:
+      "Estrategia de activos, ocupación comercial e inversión inmobiliaria con foco en rentabilidad sostenible.",
   },
   {
     icon: UtensilsCrossed,
-    title: "Alimentacion Industrial",
-    description: "Soluciones para plantas y grandes organizaciones que necesitan continuidad operativa, seguridad alimentaria y eficiencia de costos en escala.",
-    highlights: [
-      "Diseño de servicio para comedores industriales",
-      "Control de calidad y cumplimiento sanitario",
-      "Optimizacion de costos y logistica alimentaria"
-    ]
-  }
+    title: "Alimentación Industrial",
+    description:
+      "Continuidad operativa, seguridad alimentaria y eficiencia de costos para plantas y grandes organizaciones.",
+  },
+  {
+    icon: Landmark,
+    title: "Finanzas",
+    description:
+      "Asesoría en seguros, ART y gestión financiera integral para proteger y potenciar el capital empresarial.",
+  },
+  {
+    icon: Cpu,
+    title: "Tecnología",
+    description:
+      "Transformación digital y soluciones tecnológicas alineadas a la operación y al crecimiento del negocio.",
+  },
 ]
 
 export function Services() {
   return (
-    <section id="servicios" className="py-24 bg-muted/30">
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-accent font-semibold text-sm uppercase tracking-wider">
-            Motores de Negocio
+    <section id="servicios" className="relative w-full overflow-hidden bg-navy-dark py-16 sm:py-24">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold-brand/40 to-transparent"
+      />
+
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-16">
+          <span className="font-sans text-xs font-semibold uppercase tracking-[0.3em] text-gold-brand">
+            Sectores
           </span>
-          <h2 className="mt-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-5xl text-balance">
-            Servicios diseñados para decisiones de{" "}
-            <span className="text-primary">alto impacto</span>
+          <h2 className="mt-4 text-balance font-serif text-2xl font-semibold uppercase tracking-wide text-white sm:text-4xl lg:text-5xl">
+            Verticales de{" "}
+            <span className="text-gold-brand">alto impacto</span>
           </h2>
-          <p className="mt-6 text-lg text-muted-foreground">
-            Priorizamos verticales rentables para Dueños, Gerentes de Compras y RRHH
-            que necesitan ejecucion rapida, control operativo y resultados medibles.
+          <p className="mt-5 font-sans text-sm tracking-wide text-muted-foreground sm:text-lg sm:tracking-wider">
+            Cinco industrias donde convertimos visión estratégica en resultados
+            operativos medibles.
           </p>
         </div>
-        
-        {/* Services grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.map((service, index) => (
-            <Card 
-              key={index} 
-              className="group bg-card border-border hover:border-accent/50 hover:shadow-xl transition-all duration-300 cursor-pointer"
+
+        <div className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-5">
+          {sectors.map((sector) => (
+            <article
+              key={sector.title}
+              className="group relative flex min-w-0 flex-col rounded-2xl border border-yellow-600/20 bg-navy-card p-5 transition-all duration-300 hover:-translate-y-1 hover:border-gold-brand/50 hover:shadow-[0_0_40px_rgba(214,166,64,0.15)] sm:p-6"
             >
-              <CardHeader>
-                <div className="w-14 h-14 rounded-xl bg-primary group-hover:bg-accent transition-colors duration-300 flex items-center justify-center mb-4">
-                  <service.icon className="w-7 h-7 text-primary-foreground" />
-                </div>
-                <CardTitle className="text-xl text-foreground group-hover:text-primary transition-colors">
-                  {service.title}
-                </CardTitle>
-                <CardDescription className="text-muted-foreground leading-relaxed">
-                  {service.description}
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-2">
-                  {service.highlights.map((highlight, idx) => (
-                    <li key={idx} className="flex items-center gap-2 text-sm text-foreground/80">
-                      <ArrowRight className="w-4 h-4 text-accent" />
-                      {highlight}
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
+              <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl border border-yellow-600/20 bg-navy-dark transition-all duration-300 group-hover:border-gold-brand/60 group-hover:bg-gold-brand/10 group-hover:shadow-[0_0_20px_rgba(214,166,64,0.2)] sm:mb-5 sm:h-12 sm:w-12">
+                <sector.icon className="h-5 w-5 text-gold-brand sm:h-6 sm:w-6" />
+              </div>
+              <h3 className="font-serif text-base font-semibold uppercase tracking-wide text-white transition-colors group-hover:text-gold-brand sm:text-lg">
+                {sector.title}
+              </h3>
+              <p className="mt-3 flex-1 font-sans text-sm leading-relaxed tracking-wide text-muted-foreground">
+                {sector.description}
+              </p>
+              <div
+                aria-hidden
+                className="mt-5 h-px w-10 bg-gold-brand/40 transition-all duration-300 group-hover:w-16 group-hover:bg-gold-brand"
+              />
+            </article>
           ))}
         </div>
       </div>

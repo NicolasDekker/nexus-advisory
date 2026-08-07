@@ -1,91 +1,88 @@
 import { Button } from "@/components/ui/button"
-import { ArrowRight, TrendingUp, Users, Globe } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import { WHATSAPP_CTA_URL } from "@/lib/whatsapp"
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center bg-primary overflow-hidden">
-      {/* Background pattern */}
-      <div className="absolute inset-0 opacity-10">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-accent rounded-full blur-3xl" />
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-accent rounded-full blur-3xl" />
-      </div>
-      
-      <div className="relative z-10 mx-auto max-w-7xl px-6 py-32 lg:px-8">
-        <div className="text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 text-accent mb-8">
-            <Globe className="w-4 h-4" />
-            <span className="text-sm font-medium">Nexus Advisory Group | 25 años de experiencia</span>
+    <section className="relative flex min-h-[calc(100vh-5rem)] items-center justify-center overflow-hidden bg-navy-dark">
+      {/* Radial gold/navy glow for depth */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 70% 55% at 50% 35%, rgba(214, 166, 64, 0.18) 0%, rgba(30, 47, 74, 0.35) 40%, rgba(24, 37, 59, 0) 70%)",
+        }}
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-gold-brand/20 blur-[120px]"
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -bottom-32 right-0 h-[360px] w-[360px] rounded-full bg-navy-card/80 blur-[100px]"
+      />
+
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8 lg:py-28">
+        <div className="mx-auto w-full max-w-4xl text-center">
+          {/* Glassmorphic badge */}
+          <div className="mb-6 inline-flex max-w-full items-center gap-2 rounded-full border border-yellow-600/30 bg-white/5 px-3 py-2 shadow-[0_0_24px_rgba(214,166,64,0.12)] backdrop-blur-md sm:mb-8 sm:px-4">
+            <span className="shrink-0 text-gold-brand" aria-hidden>
+              ✦
+            </span>
+            <span className="font-sans text-[10px] font-medium uppercase tracking-[0.2em] text-gold-brand sm:text-xs sm:tracking-[0.28em]">
+              Argentina &amp; LATAM
+            </span>
           </div>
-          
-          {/* Main headline */}
-          <h1 className="text-4xl font-bold tracking-tight text-primary-foreground sm:text-5xl md:text-6xl lg:text-7xl text-balance">
-            Optimice su inversión en{" "}
-            <span className="text-accent">salud y servicios</span>{" "}
-            hoy
+
+          <h1 className="text-balance font-serif text-3xl font-semibold uppercase leading-[1.15] tracking-wide text-white sm:text-5xl md:text-6xl lg:text-7xl">
+            Liderazgo corporativo y{" "}
+            <span className="text-gold-brand">asesoría estratégica</span>
           </h1>
-          
-          <p className="mt-8 text-lg text-primary-foreground/75 max-w-3xl mx-auto">
-            Nexus Advisory Group integra estrategia, intermediacion
-            operativa y ejecucion para RRHH y Gerencias de Compras en Argentina, LATAM y Espana.
+
+          <p className="mx-auto mt-6 max-w-2xl font-sans text-sm leading-relaxed tracking-wide text-muted-foreground sm:mt-7 sm:text-lg sm:tracking-wider">
+            Acompañamos a empresas en{" "}
+            <span className="text-white/90">Salud</span>,{" "}
+            <span className="text-white/90">Real Estate</span>,{" "}
+            <span className="text-white/90">Alimentación Industrial</span>,{" "}
+            <span className="text-white/90">Finanzas</span> y{" "}
+            <span className="text-white/90">Tecnología</span> — con visión
+            ejecutiva y ejecución operativa en Argentina y LATAM.
           </p>
-          
-          {/* CTA buttons */}
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button 
-              asChild 
-              size="lg" 
-              className="bg-accent text-accent-foreground hover:bg-accent/90 font-semibold text-base px-8"
-            >
-              <a href={WHATSAPP_CTA_URL} target="_blank" rel="noopener noreferrer">
-                Hablar por WhatsApp
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
-            <Button 
-              asChild 
-              variant="outline" 
+
+          {/* Stats callout */}
+          <div className="mx-auto mt-8 inline-flex max-w-full items-center justify-center rounded-xl border border-yellow-600/25 bg-navy-card/80 px-5 py-4 shadow-[0_0_40px_rgba(214,166,64,0.08)] backdrop-blur-sm sm:mt-10 sm:px-6">
+            <div className="text-center">
+              <p className="font-serif text-3xl font-bold tracking-wide text-gold-brand sm:text-4xl">
+                +25
+              </p>
+              <p className="mt-1 font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-white sm:text-xs sm:tracking-[0.3em]">
+                Años de experiencia
+              </p>
+            </div>
+          </div>
+
+          {/* CTAs */}
+          <div className="mx-auto mt-8 flex w-full max-w-md flex-col items-stretch justify-center gap-3 sm:mt-10 sm:max-w-none sm:flex-row sm:items-center sm:gap-4">
+            <Button
+              asChild
               size="lg"
-              className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 font-medium text-base px-8"
+              className="h-auto w-full whitespace-normal bg-gold-brand px-4 py-3 text-center text-xs font-sans font-semibold uppercase tracking-wide text-navy-dark shadow-[0_0_28px_rgba(214,166,64,0.25)] hover:bg-gold-brand/90 sm:h-12 sm:w-auto sm:px-8 sm:text-sm sm:tracking-widest"
             >
               <a href={WHATSAPP_CTA_URL} target="_blank" rel="noopener noreferrer">
-                Solicitar asesoramiento
+                Agendar Consulta
+                <ArrowRight className="ml-1 h-4 w-4 shrink-0" />
               </a>
             </Button>
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="h-auto w-full whitespace-normal border-yellow-600/30 bg-white/5 px-4 py-3 text-center text-xs font-sans font-medium uppercase tracking-wide text-white backdrop-blur-md hover:border-gold-brand/50 hover:bg-navy-card hover:text-gold-brand sm:h-12 sm:w-auto sm:px-8 sm:text-sm sm:tracking-widest"
+            >
+              <a href="#servicios">Nuestros Servicios</a>
+            </Button>
           </div>
-          
-          {/* Stats */}
-          <div className="mt-20 grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-3xl mx-auto">
-            <div className="flex flex-col items-center">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent/20 mb-3">
-                <TrendingUp className="w-6 h-6 text-accent" />
-              </div>
-              <span className="text-3xl font-bold text-primary-foreground">25+</span>
-              <span className="text-sm text-primary-foreground/60">Años de experiencia</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent/20 mb-3">
-                <Users className="w-6 h-6 text-accent" />
-              </div>
-              <span className="text-3xl font-bold text-primary-foreground">500+</span>
-              <span className="text-sm text-primary-foreground/60">Operaciones empresariales asistidas</span>
-            </div>
-            <div className="flex flex-col items-center">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-accent/20 mb-3">
-                <Globe className="w-6 h-6 text-accent" />
-              </div>
-              <span className="text-3xl font-bold text-primary-foreground">LATAM</span>
-              <span className="text-sm text-primary-foreground/60">y España</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-        <div className="w-6 h-10 rounded-full border-2 border-primary-foreground/30 flex items-start justify-center p-2">
-          <div className="w-1 h-2 bg-primary-foreground/50 rounded-full" />
         </div>
       </div>
     </section>

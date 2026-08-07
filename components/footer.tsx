@@ -1,6 +1,6 @@
 import Link from "next/link"
-import Image from "next/image"
 import { Linkedin, Twitter, Instagram } from "lucide-react"
+import { BrandLogo } from "@/components/brand-logo"
 import { WHATSAPP_CTA_URL } from "@/lib/whatsapp"
 
 const navigation = {
@@ -9,53 +9,38 @@ const navigation = {
     { name: "Servicios", href: "#servicios" },
     { name: "Caso de Éxito", href: "#caso-exito" },
     { name: "Verticales", href: "#areas" },
-    { name: "Contacto", href: "#contacto" }
+    { name: "Contacto", href: "#contacto" },
   ],
   social: [
     { name: "LinkedIn", href: "#", icon: Linkedin },
     { name: "Twitter", href: "#", icon: Twitter },
-    { name: "Instagram", href: "#", icon: Instagram }
-  ]
+    { name: "Instagram", href: "#", icon: Instagram },
+  ],
 }
 
 export function Footer() {
   return (
-    <footer className="bg-primary">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
-        <div className="grid md:grid-cols-3 gap-12">
-          {/* Brand */}
-          <div>
-            <Link href="/" className="inline-block">
-              <div className="flex items-center gap-3">
-                <Image
-                  src="/logo-consulting.jpeg"
-                  alt="Nexus Advisory Group"
-                  width={44}
-                  height={44}
-                  className="h-11 w-11 rounded-md object-contain"
-                />
-                <span className="text-xl font-bold tracking-tight text-primary-foreground">
-                  Nexus Advisory Group
-                </span>
-              </div>
-            </Link>
-            <p className="mt-4 text-sm text-primary-foreground/60 max-w-xs">
-              Nexus Advisory Group. Optimizamos inversion en salud y servicios para
-              empresas que exigen resultados operativos.
+    <footer className="border-t border-yellow-600/20 bg-navy-dark">
+      <div className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="grid w-full grid-cols-1 items-start gap-10 md:grid-cols-3 md:gap-12">
+          <div className="min-w-0">
+            <BrandLogo size="md" />
+            <p className="mt-4 max-w-xs font-sans text-sm tracking-wide text-muted-foreground sm:tracking-wider">
+              Nexus Advisory Group. Optimizamos inversión en salud y servicios
+              para empresas que exigen resultados operativos.
             </p>
           </div>
-          
-          {/* Navigation */}
+
           <div>
-            <h3 className="text-sm font-semibold text-primary-foreground mb-4">
+            <h3 className="mb-4 font-serif text-sm font-semibold uppercase tracking-widest text-gold-brand">
               Navegación
             </h3>
             <ul className="space-y-3">
               {navigation.main.map((item) => (
                 <li key={item.name}>
-                  <Link 
+                  <Link
                     href={item.href}
-                    className="text-sm text-primary-foreground/60 hover:text-accent transition-colors"
+                    className="font-sans text-sm tracking-wider text-muted-foreground transition-colors hover:text-gold-brand"
                   >
                     {item.name}
                   </Link>
@@ -63,20 +48,19 @@ export function Footer() {
               ))}
             </ul>
           </div>
-          
-          {/* Contact & Social */}
+
           <div>
-            <h3 className="text-sm font-semibold text-primary-foreground mb-4">
+            <h3 className="mb-4 font-serif text-sm font-semibold uppercase tracking-widest text-gold-brand">
               Conecta con nosotros
             </h3>
-            <p className="text-sm text-primary-foreground/60 mb-4">
+            <p className="mb-4 font-sans text-sm tracking-wider text-muted-foreground">
               contacto@nexusvitaladvisory.com
             </p>
-            <a 
-              href="https://nexusvitaladvisory.com" 
-              target="_blank" 
+            <a
+              href="https://nexusvitaladvisory.com"
+              target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-accent hover:text-accent/80 transition-colors"
+              className="font-sans text-sm tracking-wider text-gold-brand transition-colors hover:text-gold-brand/80"
             >
               nexusvitaladvisory.com
             </a>
@@ -85,17 +69,17 @@ export function Footer() {
               href={WHATSAPP_CTA_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-block text-sm font-medium text-primary-foreground underline decoration-accent/60 underline-offset-4 hover:text-accent transition-colors"
+              className="mt-4 inline-block break-words font-sans text-sm font-medium tracking-wide text-white underline decoration-gold-brand/60 underline-offset-4 transition-colors hover:text-gold-brand sm:tracking-wider"
             >
               WhatsApp: Optimice su inversión en salud y servicios hoy
             </a>
-            
-            <div className="flex gap-4 mt-6">
+
+            <div className="mt-6 flex gap-4">
               {navigation.social.map((item) => (
                 <a
                   key={item.name}
                   href={item.href}
-                  className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center text-primary-foreground/60 hover:bg-accent hover:text-accent-foreground transition-all"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-yellow-600/20 bg-navy-card text-muted-foreground transition-all hover:border-gold-brand hover:bg-gold-brand hover:text-navy-dark"
                 >
                   <span className="sr-only">{item.name}</span>
                   <item.icon className="h-5 w-5" />
@@ -104,14 +88,14 @@ export function Footer() {
             </div>
           </div>
         </div>
-        
-        {/* Bottom */}
-        <div className="mt-12 pt-8 border-t border-primary-foreground/10">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-sm text-primary-foreground/40">
-              {new Date().getFullYear()} Nexus Advisory Group. Todos los derechos reservados.
+
+        <div className="mt-12 border-t border-yellow-600/20 pt-8">
+          <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
+            <p className="text-center font-sans text-xs tracking-wide text-muted-foreground/70 sm:text-sm sm:tracking-wider md:text-left">
+              {new Date().getFullYear()} Nexus Advisory Group. Todos los derechos
+              reservados.
             </p>
-            <p className="text-sm text-primary-foreground/40">
+            <p className="text-center font-sans text-xs tracking-wide text-muted-foreground/70 sm:text-sm sm:tracking-wider md:text-right">
               Fundador: Patricio Rodriguez Couture de Troismonts
             </p>
           </div>
