@@ -45,7 +45,7 @@ export function Hero() {
             <span className="text-white/90">Salud</span>,{" "}
             <span className="text-white/90">Real Estate</span>,{" "}
             <span className="text-white/90">Alimentación Industrial</span>,{" "}
-            <span className="text-white/90">Finanzas</span> y{" "}
+            {/* <span className="text-white/90">Finanzas</span> y{" "} */}
             <span className="text-white/90">Tecnología</span> — con visión
             ejecutiva y ejecución operativa en Argentina y LATAM.
           </p>

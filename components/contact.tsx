@@ -8,14 +8,14 @@ const contactInfo = [
   {
     icon: Mail,
     title: "Email",
-    value: "contacto@nexusvitaladvisory.com",
-    href: "mailto:contacto@nexusvitaladvisory.com",
+    value: "nexusadvisoryg@gmail.com",
+    href: "mailto:nexusadvisoryg@gmail.com",
   },
   {
     icon: Globe,
     title: "Web",
     value: "nexusvitaladvisory.com",
-    href: "https://nexusvitaladvisory.com",
+    href: "https://www.nxsadvisorygroup.com",
   },
   {
     icon: MapPin,
@@ -83,7 +83,7 @@ export function Contact() {
                 Fundador
               </h3>
               <p className="mt-2 break-words font-sans text-base font-medium tracking-wide text-white sm:text-lg sm:tracking-wider">
-                Patricio Rodriguez Couture de Troismonts
+                Patricio Rodriguez Couture
               </p>
               <p className="mt-2 font-sans text-sm tracking-wide text-muted-foreground sm:tracking-wider">
                 25 años liderando operaciones y alianzas estrategicas en

@@ -1,25 +1,25 @@
-import { CheckCircle, MapPin, Building2, Briefcase } from "lucide-react"
+import { CheckCircle, HeartPulse, Building2, UtensilsCrossed, Cpu } from "lucide-react"
 
 const features = [
   {
-    icon: Building2,
+    icon: HeartPulse,
     title: "Salud",
     description: "Emergencias, laboratorios, prótesis y telemedicina",
   },
   {
-    icon: Briefcase,
-    title: "Finanzas",
-    description: "Seguros, ART y gestión financiera integral",
+    icon: Building2,
+    title: "Real Estate",
+    description: "Activos, ocupación comercial e inversión inmobiliaria",
   },
   {
-    icon: CheckCircle,
+    icon: UtensilsCrossed,
+    title: "Alimentación Industrial",
+    description: "Continuidad operativa y seguridad alimentaria",
+  },
+  {
+    icon: Cpu,
     title: "Tecnología",
     description: "Soluciones digitales y transformación empresarial",
-  },
-  {
-    icon: MapPin,
-    title: "Marketing",
-    description: "Posicionamiento y captación de clientes",
   },
 ]
 
@@ -48,18 +48,18 @@ export function About() {
               Operamos desde Argentina, llevando soluciones estratégicas a
               sectores de{" "}
               <strong className="font-semibold text-white">
-                salud, finanzas, tecnología y marketing
+                salud, tecnología Real Estate y Alimentacion Industrial
               </strong>
               . Nuestro enfoque integral nos permite entender las necesidades
               únicas de cada cliente y diseñar estrategias que generan resultados
-              medibles.
+              medibles para acompañar a empresas.
             </p>
 
             <div className="mt-8 space-y-4">
               <div className="flex items-start gap-3">
                 <CheckCircle className="mt-0.5 h-5 w-5 shrink-0 text-gold-brand" />
                 <span className="min-w-0 font-sans text-sm tracking-wide text-white sm:text-base sm:tracking-wider">
-                  Presencia en Argentina, LATAM y España
+                  Presencia en Argentina y LATAM 
                 </span>
               </div>
               <div className="flex items-start gap-3">

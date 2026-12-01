@@ -54,10 +54,10 @@ export function Footer() {
               Conecta con nosotros
             </h3>
             <p className="mb-4 font-sans text-sm tracking-wider text-muted-foreground">
-              contacto@nexusvitaladvisory.com
+              nexusadvisoryg@gmail.com
             </p>
             <a
-              href="https://nexusvitaladvisory.com"
+              href="https://www.nxsadvisorygroup.com"
               target="_blank"
               rel="noopener noreferrer"
               className="font-sans text-sm tracking-wider text-gold-brand transition-colors hover:text-gold-brand/80"

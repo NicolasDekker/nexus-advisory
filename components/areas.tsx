@@ -11,10 +11,11 @@ import {
   Pill,
   Video,
   Droplet,
-  Building,
+  Briefcase,
+  Building2,
+  Factory,
   Handshake,
   Tv,
-  Eye,
 } from "lucide-react"
 import { cn } from "@/lib/utils"
 
@@ -35,16 +36,15 @@ const areas = [
     ],
   },
   {
-    id: "seguros",
-    title: "Seguros y ART",
-    icon: Shield,
+    id: "services-in-company",
+    title: "Servicios in Company",
+    icon: Briefcase,
     description:
-      "Gestión integral y protección empresarial. Asesoramiento completo en seguros corporativos y riesgos del trabajo.",
+      "Servicios integrales dentro de la empresa, con operación, cobertura y gestión alineadas a cada organización.",
     subareas: [
-      { name: "Seguros corporativos", icon: Building },
-      { name: "ART", icon: Shield },
-      { name: "Gestión de siniestros", icon: Handshake },
-      { name: "Análisis de riesgos", icon: Eye },
+      { name: "Servicios corporativos", icon: Briefcase },
+      { name: "Operación in situ", icon: Building2 },
+      { name: "Cobertura en planta", icon: Factory }
     ],
   },
   {

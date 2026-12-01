@@ -14,7 +14,7 @@ export default function HomePage() {
       <Header />
       <Hero />
       <About />
-      <Services />
+      {/* <Services /> */}
       <CaseStudy />
       <Areas />
       <Contact />
