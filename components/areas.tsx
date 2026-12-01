@@ -28,11 +28,7 @@ const areas = [
       "Consultoría especializada para el sector de la salud, abarcando desde emergencias hasta tecnología médica avanzada.",
     subareas: [
       { name: "Emergencias", icon: Stethoscope },
-      { name: "Laboratorio", icon: TestTube },
-      { name: "Prótesis", icon: Bone },
-      { name: "Droguerías", icon: Pill },
-      { name: "Telemedicina", icon: Video },
-      { name: "Hematología", icon: Droplet },
+      { name: "Telemedicina", icon: Video }
     ],
   },
   {
